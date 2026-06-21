@@ -1,0 +1,85 @@
+{
+  "logo": {
+    "source": "./duotonepic.jpg",
+    "height": 13,
+    "padding": {
+      "top": 1,
+      "left": 2,
+      "right": 2
+    }
+  },
+  "display": {
+    "separator": " 󰁔 "
+  },
+  "modules": [
+    {
+      "type": "title",
+      "color": {
+        "user": "magenta",
+        "at": "white",
+        "host": "cyan"
+      }
+    },
+    "separator",
+    {
+      "type": "custom",
+      "format": "\u001b[34m󰻀 Operating System\u001b[0m"
+    },
+    {
+      "type": "os",
+      "key": "  ├─ ",
+      "keyColor": "blue"
+    },
+    {
+      "type": "kernel",
+      "key": "  ├─ ",
+      "keyColor": "white"
+    },
+    {
+      "type": "packages",
+      "key": "  ├─ 󰏗",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "shell",
+      "key": "  ╰─ ",
+      "keyColor": "cyan"
+    },
+    {
+      "type": "custom",
+      "key": " ",
+      "format": ""
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[35m Specifications\u001b[0m"
+    },
+    {
+      "type": "wm",
+      "key": "  ├─ ",
+      "keyColor": "blue"
+    },
+    {
+      "type": "cpu",
+      "key": "  ├─ ",
+      "keyColor": "red"
+    },
+    {
+      "type": "gpu",
+      "key": "  ├─ 󰢮",
+      "keyColor": "yellow"
+    },
+    {
+      "type": "memory",
+      "key": "  ├─ ",
+      "keyColor": "magenta"
+    },
+    {
+      "type": "uptime",
+      "key": "  ╰─ 󰅐",
+      "keyColor": "green"
+    },
+    "break",
+    "colors"
+  ]
+}
